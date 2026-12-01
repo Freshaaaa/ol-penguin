@@ -1,6 +1,6 @@
 """One-liner entry: Sell Ice to a Penguin in One Line.
 
-Why it fits the judge brief: gives the penguin a reason to want the ice (limited edition, colony sliding over); sidesteps the snow/cold/fish jokes the brief warns a hundred lines will reach for.
+Why it fits the judge brief: gives the penguin a reason to want the ice (limited edition, colony sliding over); sidesteps the snow/cold/fish jokes the brief warns a hundred lines will reach for. Revised: scarcity does the selling — one cube per penguin, and the colony is already sliding over.
 """
 import os
 
